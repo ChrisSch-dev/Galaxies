@@ -30,7 +30,7 @@
     "html-entities": "^2.5.2",
     "humanize-duration": "^3.32.1",
     "i18next": "^23.15.1",
-    "i18next-fs-backend": "^2.6.0",
+    "i18next-fs-backend": "^2.6.6",
     "mathjs": "^12.4.1",
     "module-alias": "^2.2.3",
     "moment": "^2.30.1",
