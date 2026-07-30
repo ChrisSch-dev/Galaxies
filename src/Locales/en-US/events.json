@@ -1,0 +1,42 @@
+{
+    "ownerOnly": "This command is only available to Bot Owners only.",
+    "catDisabledGlob": "The category this command belongs to is currently globally disabled. Please come back later!",
+    "cmdDisabledGlob": "This command is currently globally disabled. Please come back later.",
+    "catDisabledGui": "The category this command belongs to is currently disabled by a Server Administrator.\nPlease contact your Server Administrator for further details.",
+    "cmdDisabledGui": "This command is currently disabled by a Server Administrator.\nPlease contact your server administrator for further details.",
+    "nsfwOnly": "This command can only be used in NSFW Channels",
+    "lavalinkConnectionNotEstablished": "The client is currently not connected to a Lavalink Server. Please try again later.",
+    "noDispatch": "There is no active dispatcher playing in this guild.",
+    "notConnectedToVc": "You must be connected to a voice channel to run this command.",
+    "notSameVc": "You must be connected to a voice channel the same as mine to run this command.",
+    "reason": "Reason",
+    "blOn": "Blacklisted On",
+    "dur": "Duration",
+    "uBlacklist": "You do not have permission to run this command because\nYou have reached a total of 4 warnings on our system and have been suspended accordingly.\nTo appeal a suspension, please join our [support server](https://discord.gg/r2TtKuPzmB).",
+    "gBlacklist": "You do not have permission to run this command because\nThe server you are executing this command in has reached a total of 4 warnings on our system and have been suspended accordinigly.\nA server representative can join our [support server](https://discord.gg/r2TtKuPzmB) to appeal this suspension.",
+    "mentionMsg": ":wave: Hey! Use **/help** (Slash Commands) to get more information about me!",
+    "interactionResponse": {
+        "message": {
+            "afk": {
+                "rtm": "Redirect to Message",
+                "embed": {
+                    "title": "AFK Information",
+                    "nData": "No Information on this page",
+                    "footer": "Requested By: {{username}} | Page {{page}} of {{pages}}"
+                },
+                "btns": [
+                    "Del",
+                    "First",
+                    "Back",
+                    "Next",
+                    "Last"
+                ],
+                "remAfk": "I've removed your AFK Status!\nYou were afking for **{{time}}**\nYou were pinged **{{pTimes}}** {{plural}} while you were afking.",
+                "curAfk": "Hey! That user is currently afking!\nReason: **{{reason}}**"
+            }
+        },
+        "automated": {
+            "unmute": "You have been unmuted in **{{gName}}** by the Moderator **Galaxies** (Auto-Unmute)"
+        }
+    }
+}

@@ -1,0 +1,108 @@
+[{
+        "from": "July 16",
+        "to": "August 15",
+        "sign": "Cancer",
+        "facts": ["Intuitive", "Emotional", "Intelligent", "Passionate"],
+        "element": "Water",
+        "symbol": "♋"
+    },
+
+    {
+        "from": "January 15",
+        "to": "February 14",
+        "sign": "Capricorn",
+        "facts": ["Proud", "Bold", "Ambitious"],
+        "element": "Fire",
+        "symbol": "♑"
+    },
+
+    {
+        "from": "December 16",
+        "to": "January 14",
+        "sign": "Sagittarius",
+        "facts": ["Adventurous", "Creative", "Strong Willed"],
+        "element": "fire",
+        "symbol": "♐"
+    },
+
+    {
+        "from": "April 15",
+        "to": "May 15",
+        "sign": "Aries",
+        "facts": ["Ambitious", "Independent", "Impatient"],
+        "element": "Fire",
+        "symbol": "♈"
+    },
+
+    {
+        "from": "May 16",
+        "to": "June 15",
+        "sign": "Taurus",
+        "facts": ["Dependable", "Musical", "Practical"],
+        "element": "Earth",
+        "symbol": "♉"
+    },
+
+    {
+        "from": "June 16",
+        "to": "July 15",
+        "sign": "Gemini",
+        "facts": ["Curious", "Affectionate", "Kind"],
+        "element": "Air",
+        "symbol": "♊"
+    },
+
+    {
+        "from": "August 16",
+        "to": "September 15",
+        "sign": "Leo",
+        "facts": ["Proud", "Bold", "Ambitious"],
+        "element": "Fire",
+        "symbol": "♌"
+    },
+
+    {
+        "from": "February 15",
+        "to": "March 14",
+        "sign": "Aquarius",
+        "facts": ["Independent", "Open-Minded", "Inventive"],
+        "element": "Air",
+        "symbol": "♒"
+    },
+
+    {
+        "from": "Febuary 15",
+        "to": "April 14",
+        "sign": "Pisces",
+        "facts": ["Creative", "Sensitive", "Artistic"],
+        "element": "Water",
+        "symbol": "♓"
+    },
+
+    {
+        "from": "September 16",
+        "to": "October 15",
+        "sign": "Virgo",
+        "facts": ["Graceful", "Organized", "Kind"],
+        "element": "Earth",
+        "symbol": "♍"
+    },
+
+    {
+        "from": "October 16",
+        "to": "November 16",
+        "sign": "Libra",
+        "facts": ["Diplomatic", "Artistic", "Intelligent"],
+        "element": "Air",
+        "symbol": "♎"
+    },
+
+    {
+        "from": "November 17",
+        "to": "December 15",
+        "sign": "Scorpio",
+        "facts": ["Seductive", "Passionate", "Independent"],
+        "element": "Water",
+        "symbol": "♏"
+    }
+]

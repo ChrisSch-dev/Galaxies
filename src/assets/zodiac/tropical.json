@@ -1,0 +1,108 @@
+[{
+    "from": "June 21",
+    "to": "July 23",
+    "sign": "Cancer",
+    "facts": ["Intuitive", "Emotional", "Intelligent", "Passionate"],
+    "element": "Water",
+    "symbol": "♋"
+  },
+
+  {
+    "from": "December 22",
+    "to": "January 20",
+    "sign": "Capricorn",
+    "facts": ["Proud", "Bold", "Ambitious"],
+    "element": "Fire",
+    "symbol": "♑"
+  },
+
+  {
+    "from": "November 23",
+    "to": "December 22",
+    "sign": "Sagittarius",
+    "facts": ["Adventurous", "Creative", "Strong Willed"],
+    "element": "fire",
+    "symbol": "♐"
+  },
+
+  {
+    "from": "March 21",
+    "to": "April 20",
+    "sign": "Aries",
+    "facts": ["Ambitious", "Independent", "Impatient"],
+    "element": "Fire",
+    "symbol": "♈"
+  },
+
+  {
+    "from": "April 20",
+    "to": "May 21",
+    "sign": "Taurus",
+    "facts": ["Dependable", "Musical", "Practical"],
+    "element": "Earth",
+    "symbol": "♉"
+  },
+
+  {
+    "from": "May 21",
+    "to": "June 21",
+    "sign": "Gemini",
+    "facts": ["Curious", "Affectionate", "Kind"],
+    "element": "Air",
+    "symbol": "♊"
+  },
+
+  {
+    "from": "July 23",
+    "to": "August 23",
+    "sign": "Leo",
+    "facts": ["Proud", "Bold", "Ambitious"],
+    "element": "Fire",
+    "symbol": "♌"
+  },
+
+  {
+    "from": "January 20",
+    "to": "February 19",
+    "sign": "Aquarius",
+    "facts": ["Independent", "Open-Minded", "Inventive"],
+    "element": "Air",
+    "symbol": "♒"
+  },
+
+  {
+    "from": "February 19",
+    "to": "March 21",
+    "sign": "Pisces",
+    "facts": ["Creative", "Sensitive", "Artistic"],
+    "element": "Water",
+    "symbol": "♓"
+  },
+
+  {
+    "from": "August 23",
+    "to": "September 23",
+    "sign": "Virgo",
+    "facts": ["Graceful", "Organized", "Kind"],
+    "element": "Earth",
+    "symbol": "♍"
+  },
+
+  {
+    "from": "September 23",
+    "to": "October 23",
+    "sign": "Libra",
+    "facts": ["Diplomatic", "Artistic", "Intelligent"],
+    "element": "Air",
+    "symbol": "♎"
+  },
+
+  {
+    "from": "October 23",
+    "to": "November 22",
+    "sign": "Scorpio",
+    "facts": ["Seductive", "Passionate", "Independent"],
+    "element": "Water",
+    "symbol": "♏"
+  }
+]

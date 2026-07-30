@@ -1,0 +1,8 @@
+.env
+~
+.vscode
+.git
+desktop.ini
+UpdateDatabaseValue.js
+node_modules
+.idea

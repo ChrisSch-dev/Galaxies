@@ -1,0 +1,32 @@
+{
+	"junk": {
+		"symbol": "🔧",
+		"max": 2,
+		"min": 1
+	},
+	"common": {
+		"symbol": "🐟",
+		"max": 5,
+		"min": 2
+	},
+	"uncommon": {
+		"symbol": "🐠",
+		"max": 10,
+		"min": 5
+	},
+	"rare": {
+		"symbol": "🐡",
+		"max": 20,
+		"min": 10
+	},
+    "epic": {
+        "symbol": "🦐",
+        "max": 30,
+        "min": 20
+    },
+    "legendary": {
+        "symbol": "🦈",
+        "max": 40,
+        "min": 30
+    }
+}

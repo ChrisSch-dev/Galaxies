@@ -1,0 +1,42 @@
+{
+    "ownerOnly": "此命令僅適用於機器人擁有者。",
+    "catDisabledGlob": "該命令所屬的類別目前被全局禁用。請稍後再來!",
+    "cmdDisabledGlob": "此命令目前被全局禁用。請稍後再來。",
+    "catDisabledGui": "該命令所屬的類別目前已被伺服器管理員禁用。\n請聯繫您的伺服器管理員獲取更多詳細資訊。",
+    "cmdDisabledGui": "此命令目前已被伺服器管理員禁用。\n請聯繫您的伺服器管理員獲取更多詳細資訊。",
+    "nsfwOnly": "此命令僅可在NSFW頻道中使用",
+    "lavalinkConnectionNotEstablished": "客戶端目前未連接到Lavalink伺服器。請稍後再試。",
+    "noDispatch": "此公會中沒有正在播放的音樂系統",
+    "notConnectedToVc": "您必須連接到語音頻道才能運行此命令。",
+    "notSameVc": "您必須連接到與我相同的語音頻道才能運行此命令。",
+    "reason": "原因",
+    "blOn": "列入黑名單時間",
+    "dur": "持續時間",
+    "uBlacklist": "您沒有權限運行此命令,因為\n您在我們的系統中總共獲得了4次警告,並已相應被暫停。\n如需申訴暫停,請加入我們的[支援伺服器](https://discord.gg/r2TtKuPzmB)。",
+    "gBlacklist": "您沒有權限運行此命令,因為\n您所執行此命令的伺服器在我們的系統中總共獲得了4次警告,並已相應被暫停。\n伺服器代表可以加入我們的[支援伺服器](https://discord.gg/r2TtKuPzmB)以申訴此次暫停。",
+    "mentionMsg": ":wave: 嘿!使用**/help**來獲取有關我的更多資訊!",
+    "interactionResponse": {
+        "message": {
+            "afk": {
+                "rtm": "重定向到消息",
+                "embed": {
+                    "title": "AFK 資訊",
+                    "nData": "此頁面上沒有資訊",
+                    "footer": "要求者: {{username}} | 第 {{page}} 頁,共 {{pages}} 頁"
+                },
+                "btns": [
+                    "刪除",
+                    "首頁",
+                    "上一頁",
+                    "下一頁",
+                    "尾頁"
+                ],
+                "remAfk": "我已經移除了你的AFK狀態!\n你已經AFK了 **{{time}}**\n你AFK的時候被提到了 **{{pTimes}}** 次",
+                "curAfk": "嘿!該用戶目前AFK中!\n原因: **{{reason}}**"
+            }
+        },
+        "automated": {
+            "unmute": "您已在 **{{gName}}** 中被管理員 **Galaxies** (自動解禁) 取消靜音"
+        }
+    }
+}

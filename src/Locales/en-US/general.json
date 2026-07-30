@@ -1,0 +1,50 @@
+{
+    "uNotFound": "I cannot find the specified user",
+    "cNotFound": "I cannot find the specified channel",
+    "rNotFound": "I cannot find the specified role",
+    "uNotInVc": "The specified user is not in a voice channel.",
+    "cannotBeAuth": "The mentioned user cannot be the Command Author",
+    "uNoPfp": "The specified user does not have a Profile Picture",
+    "sNoIcon": "The current server does not have an unique icon.",
+    "dbErr": "Something went wrong while writing the Database! Please try again later.",
+    "timeout": "Timeout! Please try again.",
+    "opCan": "Operation Canceled",
+    "none": "None",
+    "ena": "Enabled",
+    "dis": "Disabled",
+    "yes": "Yes",
+    "no": "no",
+    "na": "Not Applicable",
+    "naa": "Not Available",
+    "cm": "Click Me",
+    "unknown": "Unknown",
+    "permanent": "Permanent",
+    "reason": "Reason",
+    "cmdExeFail": "Command Execution Failed",
+    "successUpdateConf": "Successfully updated the server configuration",
+    "permissions": {
+        "client": "I do not have the sufficient permission to execute this command.",
+        "user": "You do not have the sufficient permission to execute this command.",
+        "missing": "Missing Permission(s)"
+    },
+    "args": {
+        "missing": "You are missing some command arguments",
+        "missingArgs": "Missing Arguments"
+    },
+    "category": {
+        "title": "Category Disabled",
+        "disabled": "The category that this command is in is currently disabled in this server.\nPlease contact your Server Administrator for more information."
+    },
+    "error": {
+        "faulty": "Something went wrong while executing this command!",
+        "exceptStatus": {
+            "title": "Exception Status",
+            "field": "Exception Logged To Console"
+        },
+        "errCode": {
+            "title": "Error Code",
+            "notFound": "Not Available",
+            "message": "Error Message"
+        }
+    }
+}

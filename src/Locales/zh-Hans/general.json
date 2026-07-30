@@ -1,0 +1,50 @@
+{
+    "uNotFound": "找不到指定的用户",
+    "cNotFound": "找不到指定的频道",
+    "rNotFound": "找不到指定的身分组",
+    "uNotInVc": "指定的用户不在语音频道中",
+    "cannotBeAuth": "提及的用户不能是命令作者",
+    "uNoPfp": "指定的用户没有自定义个人头像",
+    "sNoIcon": "当前的服务器没有自定义服务器图标",
+    "dbErr": "写入数据库时发生错误！请稍后再试",
+    "timeout": "已超时！请重试",
+    "opCan": "操作已取消",
+    "none": "无",
+    "ena": "启用",
+    "dis": "禁用",
+    "yes": "是",
+    "no": "否",
+    "na": "不适用",
+    "naa": "不可用",
+    "cm": "点击我",
+    "reason": "原因",
+    "unknown": "未知",
+    "permanent": "永久",
+    "cmdExeFail": "命令执行失败",
+    "successUpdateConf": "已成功更新伺服器配置",
+    "permissions": {
+        "client": "我没有足够的权限来执行此命令。",
+        "user": "您没有足够的权限来执行此命令。",
+        "missing": "缺少权限"
+    },
+    "args": {
+        "missing": "您遗漏了一些命令参数",
+        "missingArgs": "缺少参数"
+    },
+    "category": {
+        "title": "类别已禁用",
+        "disabled": "此命令所属的类别目前在此服务器中已被禁用。\n请联系您的服务器管理员以了解更多信息。"
+    },
+    "error": {
+        "faulty": "在执行此命令时发生错误！",
+        "exceptStatus": {
+            "title": "异常状态",
+            "field": "已记录到控制台的异常"
+        },
+        "errCode": {
+            "title": "错误代码",
+            "notFound": "不适用",
+            "message": "错误消息"
+        }
+    }
+}
